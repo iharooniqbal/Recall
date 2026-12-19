@@ -1,0 +1,8 @@
+What does len([1, 2, 3]) return?,3
+What is a list comprehension?,A short way to build a list: [x*2 for x in nums]
+What does the keyword yield do?,Makes a function a generator that hands back values one at a time
+Difference between a list and a tuple?,Lists can change (mutable); tuples cannot (immutable)
+What does if __name__ == '__main__' do?,Runs the code only when the file is run directly and not when it is imported
+How do you read a file safely?,with open('f.txt') as f: data = f.read()
+What is a decorator?,A function that wraps another function to add behaviour: @name
+What does Flask's @app.route do?,Maps a URL to a Python function

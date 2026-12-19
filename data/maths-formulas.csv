@@ -1,0 +1,12 @@
+Derivative of x^n,n·x^(n−1)
+Derivative of sin x,cos x
+Derivative of cos x,−sin x
+Derivative of e^x,e^x
+Derivative of ln x,1/x
+Product rule,(fg)′ = f′g + fg′
+Quotient rule,(f/g)′ = (f′g − fg′) / g²
+Chain rule,(f(g(x)))′ = f′(g(x))·g′(x)
+Integral of x^n (n ≠ −1),x^(n+1)/(n+1) + C
+Integral of 1/x,ln|x| + C
+Quadratic formula,x = (−b ± √(b² − 4ac)) / 2a
+Sum of an arithmetic series,n/2 · (first + last)
